@@ -1,0 +1,15 @@
+export default function WhatsAppButton() {
+    return (
+        <a
+            href="https://wa.me/919876543210"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="fixed bottom-6 right-6 bg-green-500 hover:bg-green-600 text-white px-5 py-4 rounded-full shadow-xl z-50 flex items-center gap-2"
+        >
+            <span>💬</span>
+            <span className="hidden md:block">
+        Chat Now
+      </span>
+        </a>
+    );
+}
